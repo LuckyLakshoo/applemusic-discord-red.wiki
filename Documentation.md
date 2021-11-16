@@ -8,3 +8,5 @@
 
 [Cog Shared API](https://docs.discord.red/en/stable/framework_apikeys.html)
 
+[Cog Streams](https://github.com/Cog-Creators/Red-DiscordBot/blob/V3/develop/docs/cog_guides/streams.rst)
+
